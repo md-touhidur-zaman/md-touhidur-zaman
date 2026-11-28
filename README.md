@@ -3,19 +3,19 @@
 </div>  
   
 
-### <div align="center">I'm Md Touhidur Zaman, a full-stack web developer speacilizing in React, Next Js, Typescript and scalable backend system. 👨‍💻 working in this field since 2022 🚀</div>  
+### <div align="center">I'm Md Touhidur Zaman, a full-stack web developer specializing in React, Next .js, TypeScript, and scalable backend systems. 👨‍💻 Working in this field since 2022 🚀</div>  
   
 
 
 
 ### About Me  
-- 🔭 I’m currently working on [One Outsourcing BD](https://github.com/md-touhidur-zaman/One_Outsourcing_BD) Website.  
+- 🔭 I’m currently working to learn the Python programming language to develop an AI model.  
   
 
 - 🌱 I’m currently learning Docker  
   
 
-- ❓ Ask me about anything related to MERN stack and related technologies  
+- ❓ Ask me about anything related to the MERN stack and related technologies  
   
 
 - ⚡ Fun fact: I use tabs over spaces  
